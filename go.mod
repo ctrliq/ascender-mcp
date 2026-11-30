@@ -3,7 +3,7 @@ module github.com/ctrliq/ascender-mcp
 go 1.26.0
 
 require (
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	github.com/prometheus/client_golang v1.25.0
 )
 
