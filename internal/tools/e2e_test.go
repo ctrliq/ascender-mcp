@@ -3,6 +3,7 @@ package tools
 import (
 	"context"
 	"encoding/json"
+	"fmt"
 	"net/http"
 	"net/http/httptest"
 	"strings"
@@ -69,7 +70,7 @@ func TestEndToEnd(t *testing.T) {
 		t.Fatalf("upstream saw Authorization %q, want bearer forwarded", gotAuth)
 	}
 	page, _ := res.StructuredContent.(map[string]any)
-	if page["total"] != float64(1) {
+	if fmt.Sprint(page["total"]) != "1" {
 		t.Fatalf("list_projects structured content = %v, want total 1", res.StructuredContent)
 	}
 
